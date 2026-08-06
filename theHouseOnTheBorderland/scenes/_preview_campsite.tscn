@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cxbn8sxeag8wg"]
+
+[ext_resource type="Script" path="res://scenes/_capture.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bjhdyojdrvd4c" path="res://scenes/environments/campsite_tent.tscn" id="2"]
+
+[node name="PreviewRoot" type="Node3D" unique_id=2046047326]
+script = ExtResource("1")
+
+[node name="CampsiteTent" parent="." unique_id=626924275 instance=ExtResource("2")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=851933732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 5)
